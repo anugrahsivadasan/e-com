@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "name": "Fjallraven Backpack",
+    "price": 999,
+    "category": "Bags",
+    "rating": 4.5,
+    "image": "https://t3.ftcdn.net/jpg/06/14/08/36/360_F_614083601_T80sYBqH8fRdswDgJalV3TSMdvIdPsEi.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mens Casual Shirt",
+    "price": 699,
+    "category": "Men's Clothing",
+    "rating": 4.3,
+    "image": "https://a.storyblok.com/f/191576/768x432/421c64c748/white_background_card.webp"
+  },
+  {
+    "id": 3,
+    "name": "Silver Dragon Ring",
+    "price": 1299,
+    "category": "Jewellery",
+    "rating": 4.6,
+    "image": "https://media.istockphoto.com/id/1389474571/photo/solitaire-diamond-engagement-ring-with-wedding-ring.jpg?s=612x612&w=0&k=20&c=K-HkyLGb_vwduyib53OJrj-Tl2424FSYFvRlXVrbhtk="
+  },
+  {
+    "id": 4,
+    "name": "Samsung Galaxy Watch",
+    "price": 5499,
+    "category": "Electronics",
+    "rating": 4.4,
+    "image": "https://static1.xdaimages.com/wordpress/wp-content/uploads/2023/06/samsung-galaxy-watch-6-1686928999-0-0.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Bluetooth Earbuds",
+    "image": "https://png.pngtree.com/png-clipart/20240304/original/pngtree-compact-and-wireless-bluetooth-earphones-offering-freedom-comfort-set-against-a-png-image_14500682.png",
+    "price": 999,
+    "category": "Electronics",
+    "rating": 4.3
+  },
+  {
+    "id": 11,
+    "name": "Men's Sneakers",
+    "image": "https://t3.ftcdn.net/jpg/02/77/57/08/360_F_277570866_4paYMmM6jGZC70J4wJhRNlML3JzRWJKQ.jpg",
+    "price": 2199,
+    "category": "Men's Clothing",
+    "rating": 4.2
+  },
+  {
+    "id": 12,
+    "name": "Women's Handbag",
+    "image": "https://media.istockphoto.com/id/618731934/photo/orange-handbag.jpg?s=612x612&w=0&k=20&c=Ot3RRnqbrWe4rqD3BelTS-LI6GdMKxE39gLbopEem9E=",
+    "price": 1899,
+    "category": "Bags",
+    "rating": 4.0
+  },
+  {
+    "id": 13,
+    "name": "Silver Pendant Necklace",
+    "image": "https://png.pngtree.com/png-clipart/20231017/original/pngtree-silver-necklace-jewelry-free-photo-png-image_13325715.png",
+    "price": 899,
+    "category": "Jewellery",
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "name": "Wireless Keyboard",
+    "image": "https://png.pngtree.com/recommend-works/png-clipart/20250512/ourmid/pngtree-green-and-white-keys-white-keyboard-png-image_16211663.png",
+    "price": 1450,
+    "category": "Electronics",
+    "rating": 4.0
+  },
+  {
+    "id": 15,
+    "name": "Analog Wrist Watch",
+    "image": "https://media.istockphoto.com/id/1180244659/photo/luxury-watch-isolated-on-white-background-with-clipping-path-for-artwork-or-design-black.jpg?s=612x612&w=0&k=20&c=yeFNfkQmcVV9BTUlZO8vY_oLOQgDAt23LfCbF1e3fbI=",
+    "price": 1999,
+    "category": "Jewellery",
+    "rating": 3.6
+  },
+  { "id": 16, "name": "Leather Tote Bag", "price": 1652, "category": "Bags", "rating": 3.6, "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" },
+  { "id": 17, "name": "Sterling Silver Ring", "price": 2315, "category": "Jewellery", "rating": 4.6, "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSARfWeyfNnB4qAVApqmdIgkSVJ3JY74DvNgQ&s" },
+  { "id": 18, "name": "Campus Backpack", "price": 5456, "category": "Bags", "rating": 3.9, "image": "https://m.media-amazon.com/images/I/81RNLh6-kaL._UY1100_.jpg" },
+  { "id": 19, "name": "Smart Watch", "price": 996, "category": "Electronics", "rating": 3.6, "image": "https://img.freepik.com/premium-photo/white-modern-smart-watch-mockup-with-strap-white-background-3d-rendering_476612-18565.jpg" },
+  { "id": 20, "name": "Wireless Earbuds", "price": 4520, "category": "Electronics", "rating": 3.5, "image": "https://www.portronics.com/cdn/shop/files/Harmonics_Twins_S6_wireless_earbuds_with_ENC.jpg?v=1741169432" },
+  { "id": 21, "name": "Weekender Duffel", "price": 5670, "category": "Bags", "rating": 5.0, "image": "https://images-cdn.ubuy.co.in/668b28b95e405564454ac9db-convertible-garment-duffel-bag-for.jpg" },
+  { "id": 22, "name": "Diamond Pendant", "price": 4792, "category": "Jewellery", "rating": 4.1, "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_.jpg" },
+  { "id": 23, "name": "Men's Casual Shirt", "price": 4818, "category": "Men's Clothing", "rating": 4.1, "image": "https://png.pngtree.com/png-vector/20231209/ourmid/pngtree-casual-man-shirt-in-red-and-blue-color-png-image_11189191.png" },
+  { "id": 24, "name": "Pearl Drop Earrings", "price": 2896, "category": "Jewellery", "rating": 3.2, "image": "https://static.vecteezy.com/system/resources/previews/060/425/346/non_2x/vibrant-elegant-a-pair-of-elegant-pearl-drop-earrings-shimmering-under-soft-lighting-front-view-isolateon-transparent-background-high-resolution-product-photography-high-quality-free-png.png" },
+  { "id": 25, "name": "Crossbody Sling Bag", "price": 4883, "category": "Bags", "rating": 3.6, "image": "https://sreeleathers.com/cdn/shop/files/66748_750_3_copy_1200x.jpg?v=1725868732" },
+  { "id": 26, "name": "Gold Plated Bracelet", "price": 1969, "category": "Jewellery", "rating": 3.8, "image": "https://m.media-amazon.com/images/I/515qo8buEZL._UY1100_.jpg" },
+  { "id": 27, "name": "Canvas Backpack", "price": 5731, "category": "Bags", "rating": 4.0, "image": "https://www.shutterstock.com/image-photo/blue-backpack-isolated-on-white-600nw-2427310619.jpg" },
+  { "id": 28, "name": "Plaid Button-Up", "price": 4354, "category": "Men's Clothing", "rating": 4.7, "image": "https://www.yoopershirts.com/cdn/shop/products/FLANNEL-RED-2021_42f55e95-0264-47f9-8a3c-760c99215616_600x.png?v=1636139482" },
+  { "id": 29, "name": "Travel Duffel Bag", "price": 5266, "category": "Bags", "rating": 3.9, "image": "https://tiimg.tistatic.com/fp/1/008/259/zipper-plain-rexine-travel-duffle-bag-for-sports-use-570.jpg" },
+  { "id": 30, "name": "Sterling Silver Necklace", "price": 852, "category": "Jewellery", "rating": 4.4, "image": "https://m.media-amazon.com/images/I/61aFkko8pgL._UY1100_.jpg" },
+  { "id": 31, "name": "Bluetooth Speaker", "price": 2620, "category": "Electronics", "rating": 4.0, "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiFHi44Y3cKEHxs8Lmqk81G7eNjPTaF-wg8A&s" },
+  { "id": 32, "name": "Denim Shirt", "price": 1975, "category": "Men's Clothing", "rating": 3.5, "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg" },
+  { "id": 33, "name": "Laptop Tote Bag", "price": 2555, "category": "Bags", "rating": 3.0, "image": "https://m.media-amazon.com/images/I/51X9FPM44OL._UY1000_.jpg" },
+  { "id": 34, "name": "Leather Weekender Bag", "price": 5767, "category": "Bags", "rating": 4.9, "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" },
+  { "id": 35, "name": "Mini Crossbody Bag", "price": 699, "category": "Bags", "rating": 4.4, "image": "https://media.istockphoto.com/id/1365118618/photo/blue-fashion-purse-handbag-on-white-background-isolated.jpg?s=612x612&w=0&k=20&c=VNszfC0cxenqZGhjlr3gqqvzHWREuhdY_H3CKF1B38g=" }
+  
+ 
+  
+
+
+  
+]
